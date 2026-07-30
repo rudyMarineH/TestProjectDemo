@@ -1,0 +1,12 @@
+{
+  "validSpend": {
+    "amount": 25.50,
+    "merchant": "Coffee Shop",
+    "currency": "USD"
+  },
+  "zeroSpend": {
+    "amount": 0,
+    "merchant": "Test Merchant",
+    "currency": "USD"
+  }
+}

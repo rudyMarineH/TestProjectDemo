@@ -1,0 +1,4 @@
+{
+  "validCurrencies": ["USD", "EUR", "GBP", "JPY", "CAD"],
+  "invalidCurrencies": ["XXX", "ABC", "123"]
+}
