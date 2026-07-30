@@ -1,0 +1,38 @@
+{
+  "customer": {
+    "email": "sarah.miller@example.com",
+    "password": "Miller2024!",
+    "name": "Sarah Miller",
+    "kycStatus": "verified",
+    "accounts": {
+      "checking": { "id": "acc-001", "type": "checking", "balance": 5000, "status": "active" },
+      "savings":  { "id": "acc-002", "type": "savings",  "balance": 12000, "status": "active" }
+    },
+    "cards": {
+      "active": { "id": "card-001", "last4": "4242", "limit": 1000, "status": "active" }
+    }
+  },
+  "customerWithFrozenAccount": {
+    "email": "james.wu@example.com",
+    "password": "JamesW99!",
+    "name": "James Wu",
+    "kycStatus": "verified",
+    "accounts": {
+      "checking": { "id": "acc-003", "type": "checking", "balance": 3200, "status": "active" }
+    },
+    "cards": {
+      "blocked": { "id": "card-002", "last4": "8888", "limit": 500, "status": "blocked" }
+    }
+  },
+  "pendingKycUser": {
+    "email": "pending.user@example.com",
+    "password": "Pending123!",
+    "name": "Pending User",
+    "kycStatus": "pending"
+  },
+  "admin": {
+    "email": "ops@neobank.internal",
+    "password": "Adm!n9999",
+    "name": "Ops Admin"
+  }
+}
