@@ -1,0 +1,44 @@
+{
+  "ownAccounts": {
+    "fromAccountId": "acc-001",
+    "toAccountId": "acc-002",
+    "amount": 100.00,
+    "description": "Monthly savings"
+  },
+  "crossUser": {
+    "fromAccountId": "acc-001",
+    "toAccountId": "acc-003",
+    "amount": 50.00,
+    "description": "Pay James"
+  },
+  "toFrozenAccount": {
+    "fromAccountId": "acc-003",
+    "toAccountId": "acc-004",
+    "amount": 100.00,
+    "description": "To frozen account"
+  },
+  "sameAccount": {
+    "fromAccountId": "acc-001",
+    "toAccountId": "acc-001",
+    "amount": 50.00,
+    "description": "Self-transfer"
+  },
+  "exceedsBalance": {
+    "fromAccountId": "acc-001",
+    "toAccountId": "acc-002",
+    "amount": 999999.00,
+    "description": "Exceeds balance"
+  },
+  "zeroAmount": {
+    "fromAccountId": "acc-001",
+    "toAccountId": "acc-002",
+    "amount": 0,
+    "description": "Zero transfer"
+  },
+  "negativeAmount": {
+    "fromAccountId": "acc-001",
+    "toAccountId": "acc-002",
+    "amount": -50.00,
+    "description": "Negative transfer"
+  }
+}

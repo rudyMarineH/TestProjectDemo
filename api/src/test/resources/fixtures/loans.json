@@ -1,0 +1,9 @@
+{
+  "validTerms": [12, 24, 36, 48, 60],
+  "invalidTerms": [0, 6, 13, 72, 120],
+  "overMaxAmount": 50001,
+  "repayment": {
+    "accountId": "acc-001",
+    "amount": 302.11
+  }
+}
