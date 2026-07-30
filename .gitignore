@@ -1,0 +1,12 @@
+# Maven build output
+target/
+
+# Maven wrapper
+.mvn/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# macOS
+.DS_Store
